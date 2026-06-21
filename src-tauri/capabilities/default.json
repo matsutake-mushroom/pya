@@ -1,0 +1,8 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Core window capability. Filesystem and shell plugins are intentionally not enabled.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}
+
